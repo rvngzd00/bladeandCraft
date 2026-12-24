@@ -1,4 +1,0 @@
-# Owner proposal: club and loyalty
-Actual public evidence: directory describes a bonus system and 8 Sep post shows expired package offer; current program rules are unknown. Do not claim any tier, discount, gift, free treatment or membership is active. Base shows owner-labeled proposal only.
-
-Discovery: confirm existing points/packages in Altegio, how rewards are earned/redeemed, refund/cancellation and expiry terms, transferability, tax treatment, and whether customer consents to marketing. Proposed journey: authorized sign-in → visit history from provider → verified points/reward status → applicable next action → provider checkout/booking. Do not store client history in localStorage. Feature flag off by default for production. Design digital card as visual identity, not proof of eligibility. Gift card purchase requires actual payment, issuance, terms and fraud handling. No rewards involving alcohol/tobacco without explicit lawful business approval.

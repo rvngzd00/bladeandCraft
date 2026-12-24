@@ -1,6 +1,0 @@
-# Form / Character / Precision
-Proposed direction (not verified existing brand): restrained charcoal/olive, brushed pewter, paper ivory and warm brass accent. Conceptual chair engraving as hero, styled like a design object. Modern-classic typography with oversized serif and utilitarian sans. An editorial, not card-everywhere, structure: dark hero and service rows, contrasting light style atlas, dark comparison, consultation studio, craft chapter, address poster. Avoid heavy gradients, glowing effects, generic carousels and empty prose.
-
-Brand evidence: public descriptions emphasize style, comfort, coffee and barbering; visual identity and interior have not been independently observed. Keep the real business name; provisional crossed-scissors mark must not be presented as the official logo. Replace concept assets with approved materials after owner review. Keep the original dark green only if consistent with actual salon. LV default as locally appropriate starting decision, confirm audience.
-
-Signature object: custom illustrated chair with controllable perspective tilt, not true multi-angle render. Final use an owner-approved actual-chair reference and licensed photoreal model/image sequence, or use a genuine scene as static hero and preserve 2.5D motion. Never call it 360 if it is only a tilt.
