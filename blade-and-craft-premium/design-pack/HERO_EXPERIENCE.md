@@ -1,0 +1,6 @@
+# Hero signature — the chair
+Current local SVG: original detailed upholstery and chrome concept. It is not a photograph, a 3D model, the actual shop's chair, or a full angle sequence. Visual direction is coherent but final commercial quality requires actual photographic/model assets.
+
+Asset plan: request front, 3/4, side and rear images of real chair with a consistent lens and neutral background; owner approval. If obtaining licensed GLB, inspect geometry and topology, UVs, PBR roughness/metalness and leather grain; use physically plausible environment and contact shadows, avoid oversized glossy gold. Validate chair silhouette against actual reference. Render static fallback AVIF/WebP and keep as LCP. If no model, prefer real 2.5D photography and do not simulate unseen angles. Compare alternatives: scissors macro is simpler and authentic; barber pole adds motion but may not match shop; mirror scene requires real interior and accurate reflections. Choose based on asset availability rather than artificial complexity.
+
+Acceptance: hero copy and CTA readable on all widths; no asset clipping or horizontal overflow; keyboard/touch; no fake real-photo labels; reduced motion/static fallback; performance verified with Lighthouse and mobile throttling.

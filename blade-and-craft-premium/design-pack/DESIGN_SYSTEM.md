@@ -1,0 +1,6 @@
+# Design tokens / implementation
+Source: src/styles/site.css. Ink #171a16, deep #10130f, panel #23271f, paper #f0e9da, muted #b7b6a7, accent #d2bb92, line #44483d. Light atlas #e8e1d1 with dark ink and brown accent. Accent used for CTA and indexing, not everywhere. Display Georgia serif, utility system sans; no font files bundled. Both use platform fallback supporting Latvian/Cyrillic; approve licensed high-quality fonts later, audit glyphs and weights.
+
+Container max 1900px; gutters clamp 20px/5vw/110px (14px below 350); responsive section pads 56–140px. Main display 52–132px with tight leading; headers 38–82px; body 15px, controls minimum 44–48px. Hair style grid 3 columns / 2 on phones, service table-like rows, asymmetric editorial two-column sections and stacked mobile. Focus outlines; visible labels; not color-only selected states. Light section has independent contrast tokens. Buttons high contrast, no forced cursors. Use explicit reduced-motion fallback.
+
+Avoid hardcoded text in component structure: src/i18n/copy.js maps LV/EN/RU. English hairstyle names are intentionally retained international labels; add local explanations. Audit native translations before launch. The unapproved brand mark is a local concept SVG.

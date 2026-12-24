@@ -1,0 +1,188 @@
+{
+  "harness": "Chromium local React 16 adapter; Vite and GSAP not exercised",
+  "viewportChecks": [
+    {
+      "lang": "LV",
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": false
+    },
+    {
+      "lang": "LV",
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": false
+    },
+    {
+      "lang": "LV",
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": false
+    },
+    {
+      "lang": "LV",
+      "viewport": 430,
+      "documentWidth": 430,
+      "overflow": false
+    },
+    {
+      "lang": "LV",
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": false
+    },
+    {
+      "lang": "LV",
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "overflow": false
+    },
+    {
+      "lang": "LV",
+      "viewport": 1280,
+      "documentWidth": 1280,
+      "overflow": false
+    },
+    {
+      "lang": "LV",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "overflow": false
+    },
+    {
+      "lang": "LV",
+      "viewport": 1920,
+      "documentWidth": 1920,
+      "overflow": false
+    },
+    {
+      "lang": "LV",
+      "viewport": 2560,
+      "documentWidth": 2560,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 430,
+      "documentWidth": 430,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 1280,
+      "documentWidth": 1280,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 1920,
+      "documentWidth": 1920,
+      "overflow": false
+    },
+    {
+      "lang": "EN",
+      "viewport": 2560,
+      "documentWidth": 2560,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 430,
+      "documentWidth": 430,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 1280,
+      "documentWidth": 1280,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 1920,
+      "documentWidth": 1920,
+      "overflow": false
+    },
+    {
+      "lang": "RU",
+      "viewport": 2560,
+      "documentWidth": 2560,
+      "overflow": false
+    }
+  ],
+  "interactionChecks": "filter, advisor, booking handoff (not opened), escape, comparison keyboard, craft tabs, owner preview, language selection (persistence not tested)",
+  "pageErrors": [],
+  "brokenLoadedImages": []
+}

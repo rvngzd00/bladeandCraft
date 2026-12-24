@@ -1,0 +1,13 @@
+# Final QA checklist (not all complete)
+- [x] Source facts distinguished from unverified values; no guessed staff/pricing/hours.
+- [x] Node tests and JS syntax checks passed.
+- [x] Offline Chromium adapter viewport checks and selected interaction checks passed.
+- [x] Desktop/mobile preview screenshots created.
+- [ ] npm install/build and real Vite/React18/GSAP browser tests.
+- [ ] Verify all external links, provider direct/widget without real appointment.
+- [ ] Owner approval and licensed venue imagery, exact service data and team roster.
+- [ ] Actual touch, focus trap complete, screen reader and accessibility audit.
+- [ ] Lighthouse desktop/mobile 90+ targets with evidence.
+- [ ] Native language review, metadata/SEO and consent/terms.
+- [ ] Production backend authorization/security and data processing review if applicable.
+- [ ] Final owner signoff before publication; remove noindex only with consent.
