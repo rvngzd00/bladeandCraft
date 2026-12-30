@@ -808,7 +808,7 @@ export default class App extends React.Component {
           h(
             'div',
             null,
-            h('strong', { className: 'site-signature' }, 'CRAFTED BY RVNGZD®'),
+            h('strong', { className: 'site-signature' }, h('a', { className: 'creator-link', href: 'https://rvngzd.com/', target: '_blank', rel: 'noopener noreferrer' }, 'CRAFTED BY RVNGZD ©')),
           ),
         ),
         h(
